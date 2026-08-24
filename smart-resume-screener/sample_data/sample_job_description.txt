@@ -1,0 +1,23 @@
+Backend Engineer (New Grad / Early Career)
+
+We are hiring a Backend Engineer to help build data-driven, API-first products.
+
+Responsibilities:
+- Design and implement REST APIs using Python and FastAPI
+- Work with PostgreSQL and SQLAlchemy for data modeling and persistence
+- Collaborate with the data science team on ML-powered features (recommendation,
+  anomaly detection, semantic search)
+- Write clean, tested, maintainable code and participate in code review
+
+Requirements:
+- Strong fundamentals in Data Structures & Algorithms, OOP, DBMS, Operating Systems
+- Proficiency in Python and SQL
+- Experience with FastAPI or a comparable backend framework (Flask/Django)
+- Familiarity with PostgreSQL and REST API design
+- Exposure to Pandas, NumPy, and Scikit-learn for data analysis / ML integration
+- Experience with Git/GitHub-based workflows
+- Bonus: experience with Docker, AWS, or vector/semantic search (Sentence-Transformers, CLIP)
+
+Nice to have:
+- Experience building and deploying a dashboard (Streamlit)
+- Prior internship, club, or open-source project experience

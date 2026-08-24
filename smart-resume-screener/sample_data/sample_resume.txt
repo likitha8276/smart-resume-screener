@@ -1,0 +1,45 @@
+Jordan Rivera
+jordan.rivera.dev@example.com | +1 5551234567 | linkedin.com/in/jordanrivera | github.com/jordanrivera
+
+PROFILE
+Computer Science Engineering student with strong fundamentals in Data Structures & Algorithms,
+Object-Oriented Programming, DBMS, Operating Systems, and Computer Networks. Experienced in
+building backend-oriented applications using Python, FastAPI, PostgreSQL, and REST APIs, along
+with data analysis, machine learning, and interactive dashboards.
+
+EDUCATION
+State University — 2022-2026
+B.Tech in Computer Science and Engineering
+CGPA: 8.60/10
+
+SKILLS
+Programming Languages: Java, Python, SQL
+Core CS: Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Computer Networks
+Backend & Databases: FastAPI, REST API Design, PostgreSQL, SQLAlchemy
+Data Science & ML: Pandas, NumPy, Scikit-learn, PyTorch, Statistical Analysis
+Frontend & Visualization: Streamlit, Matplotlib, Seaborn, Plotly
+Tools: Git, GitHub, VS Code, Jupyter Notebook, Postman
+
+PROJECTS
+DataSense - Automated Data Insights Backend with Streamlit Dashboard
+- Built a FastAPI-based backend for automated dataset analysis, including CSV upload,
+  data cleaning, descriptive statistics, and correlation analysis.
+- Implemented Pandas-based preprocessing including duplicate removal and missing-value
+  handling using median/mode imputation.
+- Integrated Scikit-learn Isolation Forest for anomaly detection.
+- Designed REST APIs using SQLAlchemy and PostgreSQL, and built a Streamlit dashboard.
+
+AI Lost & Found System - Semantic Matching Backend (Ongoing)
+- Developing a FastAPI and PostgreSQL-based lost-and-found matching system.
+- Implemented text-based semantic matching using Sentence-Transformers.
+- Developing image-based similarity matching using CLIP embeddings.
+
+EXPERIENCE
+Data Science Club - Documentation Team Member (Oct 2024 - Apr 2025)
+- Prepared technical documentation and supported knowledge-sharing initiatives.
+
+Open Source Community Club - Event Management (Nov 2024 - Jan 2025)
+- Coordinated technical events and collaborated with student teams.
+
+CERTIFICATIONS
+The Complete SQL Bootcamp - Udemy (2024)
